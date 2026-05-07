@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment files
+.env
+
+# Outputs and logs
+outputs/
+logs/
+rejected_artifacts/
+
+# Zip files
+*.zip
+
+# OS/editor
+.DS_Store
+.vscode/
